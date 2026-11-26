@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Local databases & run outputs
+*.db
+*.sqlite3
+.browser_profile/
+output/resumes/*
+output/cover_letters/*
+output/outreach/*
+!output/resumes/.gitkeep
+!output/cover_letters/.gitkeep
+!output/outreach/.gitkeep
+dashboard.html
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,25 @@
+{{ personal.full_name }}
+{{ personal.location }}
+{{ personal.phone }} | {{ personal.email }}
+{{ personal.linkedin }}
+
+Date: {{ today_date }}
+
+Hiring Team
+{{ job.company }}
+
+Subject: Application for {{ job.title }} position
+
+Dear Hiring Manager,
+
+I am writing to express my strong enthusiasm for the {{ job.title }} opportunity at {{ job.company }}. With over 3 years of hands-on experience designing and building high-performance web applications, large-scale SaaS platforms, and cutting-edge agentic AI architectures, I have consistently focused on bridging advanced engineering capabilities with measurable product outcomes.
+
+In my recent work at Aganitha Cognitive Solutions, I architected an agentic AI platform using Next.js, Node.js, and multi-agent LLM systems that orchestrated 13+ complex tools for enterprise clients, decreasing manual workflow configuration times by 25%. Previously, I solely engineered the end-to-end frontend for DBTIPS (handling 50,000+ biological records), where my optimizations with code-splitting and lazy-loading cut bundle sizes by 70% and accelerated page loads to sub-500ms. {{ dynamic_alignment_paragraph }}
+
+I am particularly excited about {{ job.company }} because of your dedication to solving critical technical challenges. My background in TypeScript, React/Next.js, Python/FastAPI, and automated testing with Playwright equips me to contribute immediately to your engineering goals and deliver robust, scalable features from day one.
+
+Thank you for your time and consideration. I welcome the opportunity to discuss how my technical expertise and problem-solving drive can support {{ job.company }}'s continued success.
+
+Sincerely,
+
+{{ personal.full_name }}

@@ -1,0 +1,89 @@
+{
+  "personal": {
+    "full_name": "Deepanshu Taikwani",
+    "title": "Agentic AI Developer | Full Stack Engineer",
+    "phone": "+91 9982082656",
+    "email": "deepanshutaikwani456@gmail.com",
+    "linkedin": "https://linkedin.com/in/deepanshutaikwani",
+    "github": "https://github.com/deepanshutaikwani",
+    "portfolio": "",
+    "location": "Hyderabad, Telangana, India",
+    "citizenship": "India"
+  },
+  "summary": "Agentic AI Developer with 2.5+ years of experience building multi-agent LLM systems and production full-stack platforms. Built an agentic platform orchestrating 13+ bioinformatics tools for 60+ scientists across 3+ biopharma clients, and an autonomous research-monitoring agent using Google ADK and the Gemini API. Previously owned the end-to-end frontend of an enterprise bioinformatics SaaS platform. Strong in React/Next.js, Node.js, FastAPI, and RAG pipelines.",
+  "education": [
+    {
+      "institution": "University of Hyderabad",
+      "degree": "Master of Computer Applications (MCA)",
+      "gpa": "8.4 / 10",
+      "location": "Hyderabad, Telangana",
+      "period": "Nov 2022 – May 2024"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Aganitha Cognitive Solutions",
+      "location": "Hyderabad, India",
+      "title": "Junior Agentic AI Developer",
+      "period": "Sept 2025 – Present",
+      "highlights": [
+        "Architected an agentic AI platform using Next.js, Node.js, and a multi-agent LLM system that orchestrates 13+ bioinformatics tools, enabling non-engineering scientists to independently run complex analyses.",
+        "Collaborated with bioinformatics scientists to define workflow requirements and validate outputs, driving adoption among 60+ users across 3+ biopharma clients and reducing manual workflow configuration time by 25%.",
+        "Built a 'Create Micro-app' feature that automatically transforms LLM-generated research reports into interactive MDX dashboards, cutting dashboard creation time from hours to minutes across 3+ client organizations."
+      ],
+      "skills": ["Agentic AI", "Multi-agent Systems", "LLM Orchestration", "Next.js", "Node.js", "TypeScript", "MDX", "Tool Calling"]
+    },
+    {
+      "company": "Aganitha Cognitive Solutions",
+      "location": "Hyderabad, India",
+      "title": "Junior Web Developer",
+      "period": "Sept 2024 – Aug 2025",
+      "highlights": [
+        "Solely designed and developed the end-to-end frontend of DBTIPS, a bioinformatics and market-intelligence SaaS platform (React 18, TypeScript, Vite) serving internal R&D teams and enterprise pharma clients across drug pipeline, patent, and patient dataset modules, handling 50,000+ records.",
+        "Applied React.lazy, Suspense, and code-splitting across 30+ components to achieve a 70% bundle size reduction and 50% faster FCP, bringing load times under 500 ms across data-heavy modules."
+      ],
+      "skills": ["React 18", "TypeScript", "Vite", "Performance Optimization", "Code Splitting", "State Management", "REST APIs"]
+    },
+    {
+      "company": "Aganitha Cognitive Solutions",
+      "location": "Hyderabad, India",
+      "title": "Web Developer Intern",
+      "period": "Jan 2024 – Aug 2024",
+      "highlights": [
+        "Designed and owned ACE (Enzyme Characterization & Optimization Platform) end-to-end, from Figma wireframes to a production React frontend supporting multiple deep learning modules.",
+        "Wrote end-to-end tests with Playwright and JavaScript covering critical user workflows in React.js applications."
+      ],
+      "skills": ["React.js", "Playwright", "End-to-End Testing", "Figma", "UI/UX", "JavaScript"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "BioWatch",
+      "period": "Nov 2025 – Jan 2026",
+      "tech_stack": ["Python", "Google ADK", "Gemini API", "FastAPI", "Celery", "Redis", "Docker"],
+      "highlights": [
+        "Built an autonomous biopharma research-monitoring agent using Google ADK and the Gemini API that interprets natural-language queries, retrieves academic literature and industry news, and generates structured MDX reports with citations.",
+        "Designed a multi-step LLM pipeline for intent parsing, query refinement, and validation, improving relevance of retrieved results and reducing noisy outputs.",
+        "Developed a subscription-based monitoring system with scheduled execution using Celery and Redis, enabling automated research tracking and real-time notifications via Google Chat."
+      ]
+    }
+  ],
+  "technical_skills": {
+    "AI & LLM Tooling": ["Agentic AI", "Generative AI", "Multi-agent Systems", "LLM Orchestration", "Tool Calling", "RAG Pipelines", "Prompt Engineering", "Embeddings", "Google ADK", "Gemini API", "BAML", "LLM Integration"],
+    "Languages": ["Python", "TypeScript", "JavaScript", "Java"],
+    "Backend": ["Node.js", "Express.js", "FastAPI", "REST APIs", "GraphQL", "SSE Streaming", "WebSockets"],
+    "Frontend": ["React.js", "Next.js", "Tailwind CSS", "shadcn/ui", "Vite", "React Query", "Zustand"],
+    "Databases": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Vector Databases (ChromaDB)"],
+    "DevOps & Testing": ["Docker", "AWS", "Nginx", "Git/GitHub", "GitHub Actions (CI/CD)", "Playwright", "Linux", "Agile/Scrum"]
+  },
+  "screening_defaults": {
+    "authorized_to_work": "Yes",
+    "requires_sponsorship": "No",
+    "notice_period": "30 days",
+    "years_of_experience": "2.5+",
+    "current_salary": "Negotiable",
+    "expected_salary": "Competitive / Open to discussion",
+    "preferred_work_type": "Remote / Hybrid / On-site",
+    "willing_to_relocate": "Yes"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "personal": {
+    "full_name": "Jane Doe",
+    "title": "Software Engineer | Full Stack & AI",
+    "phone": "+1 (555) 019-2834",
+    "email": "jane.doe@example.com",
+    "linkedin": "https://linkedin.com/in/janedoe",
+    "github": "https://github.com/janedoe",
+    "portfolio": "https://janedoe.dev",
+    "location": "San Francisco, CA / Remote",
+    "citizenship": "United States"
+  },
+  "summary": "Full Stack & AI Engineer with 3+ years of experience designing and deploying scalable web platforms and LLM-integrated workflows. Proven track record in frontend optimization (Next.js/React), backend microservices (Python/FastAPI/Node.js), and autonomous agent development.",
+  "education": [
+    {
+      "institution": "University of Technology",
+      "degree": "B.S. in Computer Science",
+      "gpa": "3.8 / 4.0",
+      "location": "San Francisco, CA",
+      "period": "2020 – 2024"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Tech Solutions Inc.",
+      "location": "San Francisco, CA",
+      "title": "Software Engineer",
+      "period": "Jan 2024 – Present",
+      "highlights": [
+        "Architected an LLM-powered analytics platform using Next.js, FastAPI, and LangChain, reducing report generation latency by 40%.",
+        "Engineered RESTful and streaming microservices handling 20,000+ daily active requests with 99.9% uptime.",
+        "Authored comprehensive end-to-end test suites using Playwright, preventing regressions across weekly production releases."
+      ],
+      "skills": ["Next.js", "Python", "FastAPI", "PostgreSQL", "Docker", "Playwright"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "ResearchBot",
+      "period": "2025 – 2026",
+      "tech_stack": ["Python", "Gemini API", "FastAPI", "Redis", "Docker"],
+      "highlights": [
+        "Built an autonomous document-parsing agent that extracts tabular data and synthesizes citations from PDFs.",
+        "Implemented vector search using ChromaDB and embedding models, achieving 92% retrieval precision."
+      ]
+    }
+  ],
+  "technical_skills": {
+    "AI & LLM Tooling": ["LLM Orchestration", "RAG Pipelines", "Prompt Engineering", "Vector Databases", "Gemini API", "LangChain"],
+    "Languages": ["Python", "TypeScript", "JavaScript", "SQL"],
+    "Frontend": ["React.js", "Next.js", "Tailwind CSS", "Vite", "React Query", "Zustand"],
+    "Backend": ["FastAPI", "Node.js", "Express.js", "RESTful APIs", "GraphQL", "Microservices"],
+    "Databases": ["PostgreSQL", "MongoDB", "Redis", "Vector Databases (ChromaDB)"],
+    "DevOps & Testing": ["Docker", "AWS", "GitHub Actions (CI/CD)", "Playwright", "Linux", "Git"]
+  },
+  "screening_defaults": {
+    "authorized_to_work": "Yes",
+    "requires_sponsorship": "No",
+    "notice_period": "30 days",
+    "years_of_experience": "3",
+    "current_salary": "Negotiable",
+    "expected_salary": "Competitive / Open to discussion",
+    "preferred_work_type": "Remote / Hybrid",
+    "willing_to_relocate": "Yes"
+  }
+}
